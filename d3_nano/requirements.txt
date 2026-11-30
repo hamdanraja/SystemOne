@@ -1,0 +1,14 @@
+langchain-core
+streamlit
+pandas
+pydantic>=2
+requests
+# d3_transformers backend:
+jinja2>=3.1.6
+transformers>=5.0
+torch
+accelerate
+flash-linear-attention  # GPU kernels; optional on CPU
+openpyxl   # Excel export (one column per tool)
+# laya backend (optional, for A/B only):
+# laya

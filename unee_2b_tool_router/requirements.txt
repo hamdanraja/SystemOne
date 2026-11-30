@@ -1,0 +1,6 @@
+langchain-core
+streamlit
+pydantic>=2
+requests
+unee   # provides the `unee serve` command
+openpyxl   # Excel export (one column per tool)

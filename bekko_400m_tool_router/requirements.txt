@@ -1,0 +1,11 @@
+langchain-core
+streamlit
+pydantic>=2
+requests
+# Bekko runtime (pins from the model card; try unpinned first if your env differs):
+torch>=2.10,<2.11
+transformers==5.17.0
+sentence-transformers==6.1.0
+safetensors>=0.7
+tqdm>=4.67
+openpyxl   # Excel export (one column per tool)

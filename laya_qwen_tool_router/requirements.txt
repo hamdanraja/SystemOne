@@ -1,0 +1,6 @@
+laya
+langchain-core
+streamlit
+pandas
+pydantic>=2
+openpyxl   # Excel export (one column per tool)
